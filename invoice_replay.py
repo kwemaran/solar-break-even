@@ -10,9 +10,9 @@ def cents(value):
     return value.quantize(D(".01"), rounding=ROUND_HALF_UP)
 
 
-def reconstruct(row):
+def charge_subtotal(row):
     """Use net billed energy for commodity charges and delivered energy for riders."""
-    v = {k: D(x) for k, x in row.items() if k != "period"}
+    v = {k: D(x) for k, x in row.items() if k not in ("period", "observed")}
     subtotal = v["basic"]
     for quantity, rates in [
         ("net", ["energy", "deferred"]), ("kw", ["demand", "facility"]),
@@ -21,18 +21,26 @@ def reconstruct(row):
     ]:
         for rate in rates:
             subtotal += cents(v[quantity] * v[rate])
+    return subtotal
+
+
+def reconstruct(rows):
+    subtotal = sum(charge_subtotal(row) for row in rows)
     fee = cents(subtotal * D(".05"))
-    universal = cents(v["delivered"] * D(".00039"))
-    universal += cents(v["extra_universal_kwh"] * D(".00039"))
+    universal = cents(sum(D(r["delivered"]) for r in rows) * D(".00039"))
+    universal += cents(sum(D(r["extra_universal_kwh"]) for r in rows) * D(".00039"))
     return subtotal + fee + universal
 
 
 def replay():
     with (ROOT / "studies/pololu-invoice-inputs.csv").open() as f:
+        periods = {}
         for row in csv.DictReader(f):
-            bill = reconstruct(row)
-            observed = D(row["observed"])
-            yield row["period"], bill, observed, bill - observed
+            periods.setdefault(row["period"], []).append(row)
+        for period, rows in periods.items():
+            bill = reconstruct(rows)
+            observed = D(rows[0]["observed"])
+            yield period, bill, observed, bill - observed
 
 
 if __name__ == "__main__":
