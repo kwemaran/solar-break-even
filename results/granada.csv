@@ -1,0 +1,28 @@
+meter,annual_load_kwh,kwp,onsite_fraction,avoided_eur_kwh,agreement,roof_owner_npv,occupant_npv,developer_npv,subscribers_npv,all_nonnegative_before_eligibility
+water treatment,158551,10.0,0.9698,0.099284,Equipment lease,0,5007,967,0,True
+water treatment,158551,10.0,0.9698,0.099284,On-site PPA,0,3013,2961,0,True
+water treatment,158551,10.0,0.9698,0.099284,Community solar,1495,0,-389,1618,False
+water treatment,158551,20.0,0.9662,0.099279,Equipment lease,0,9923,1933,0,True
+water treatment,158551,20.0,0.9662,0.099279,On-site PPA,0,6002,5855,0,True
+water treatment,158551,20.0,0.9662,0.099279,Community solar,2991,0,-779,3235,False
+water treatment,158551,30.0,0.9318,0.099324,Equipment lease,0,13622,2900,0,True
+water treatment,158551,30.0,0.9318,0.099324,On-site PPA,0,8704,7818,0,True
+water treatment,158551,30.0,0.9318,0.099324,Community solar,4486,0,-1168,4853,False
+administration,41587,10.0,0.8785,0.098847,Equipment lease,0,3802,967,0,True
+administration,41587,10.0,0.8785,0.098847,On-site PPA,0,2660,2108,0,True
+administration,41587,10.0,0.8785,0.098847,Community solar,1495,0,-389,1618,False
+administration,41587,20.0,0.699,0.098011,Equipment lease,0,2950,1933,0,True
+administration,41587,20.0,0.699,0.098011,On-site PPA,0,4023,861,0,True
+administration,41587,20.0,0.699,0.098011,Community solar,2991,0,-779,3235,False
+administration,41587,30.0,0.5488,0.09737,Equipment lease,0,-1272,2900,0,False
+administration,41587,30.0,0.5488,0.09737,On-site PPA,0,4549,-2920,0,False
+administration,41587,30.0,0.5488,0.09737,Community solar,4486,0,-1168,4853,False
+warehouse refrigeration,46786,10.0,0.697,0.100931,Equipment lease,0,1816,967,0,True
+warehouse refrigeration,46786,10.0,0.697,0.100931,On-site PPA,0,2372,411,0,True
+warehouse refrigeration,46786,10.0,0.697,0.100931,Community solar,1495,0,-389,1618,False
+warehouse refrigeration,46786,20.0,0.5352,0.101694,Equipment lease,0,-345,1933,0,False
+warehouse refrigeration,46786,20.0,0.5352,0.101694,On-site PPA,0,3789,-2201,0,False
+warehouse refrigeration,46786,20.0,0.5352,0.101694,Community solar,2991,0,-779,3235,False
+warehouse refrigeration,46786,30.0,0.4483,0.102415,Equipment lease,0,-3706,2900,0,False
+warehouse refrigeration,46786,30.0,0.4483,0.102415,On-site PPA,0,4935,-5740,0,False
+warehouse refrigeration,46786,30.0,0.4483,0.102415,Community solar,4486,0,-1168,4853,False

@@ -41,3 +41,5 @@ See the [shared-savings study](SHARED_SAVINGS.md), [editable monthly assumptions
 [Commercial rooftop case studies](COMMERCIAL.md) cover warehouses, factories, a shopping mall and a logistics hub across six countries, including how tenant meters and community subscribers change who benefits.
 
 The calculator now compares a fixed equipment lease, on-site PPA and community solar. Review the [commercial assumptions and experiment](COMMERCIAL.md#run-the-commercial-calculator-experiment) and [participant results](results/commercial-agreements.csv).
+
+[Historical meter and tariff replay in Granada](studies/granada/README.md) compares three agreements and three array sizes for warehouse refrigeration, administration and water treatment using published load profiles and bill-derived tariff periods.
