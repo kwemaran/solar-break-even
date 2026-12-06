@@ -1,0 +1,163 @@
+weather_year,meter,kwp,capital_cost_premium,pv_kwh,onsite_fraction,agreement,owner_npv,occupant_npv,developer_npv,subscriber_npv,all_nonnegative_before_eligibility
+2019,water treatment,10,0,16704,0.9721,Equipment lease,0,7395,967,0,True
+2019,water treatment,10,0,16704,0.9721,On-site PPA,0,3735,4627,0,True
+2019,water treatment,10,0,16704,0.9721,Community solar,1495,0,1325,1801,True
+2019,water treatment,10,0.15,16704,0.9721,Equipment lease,0,7395,-533,0,False
+2019,water treatment,10,0.15,16704,0.9721,On-site PPA,0,3735,3127,0,True
+2019,water treatment,10,0.15,16704,0.9721,Community solar,1495,0,-175,1801,False
+2019,water treatment,20,0,33407,0.9547,Equipment lease,0,14295,1933,0,True
+2019,water treatment,20,0,33407,0.9547,On-site PPA,0,7336,8893,0,True
+2019,water treatment,20,0,33407,0.9547,Community solar,2991,0,2651,3603,True
+2019,water treatment,20,0.15,33407,0.9547,Equipment lease,0,14295,-1067,0,False
+2019,water treatment,20,0.15,33407,0.9547,On-site PPA,0,7336,5893,0,True
+2019,water treatment,20,0.15,33407,0.9547,Community solar,2991,0,-349,3603,False
+2019,water treatment,30,0,50111,0.8513,Equipment lease,0,16848,2900,0,True
+2019,water treatment,30,0,50111,0.8513,On-site PPA,0,9638,10111,0,True
+2019,water treatment,30,0,50111,0.8513,Community solar,4486,0,3976,5404,True
+2019,water treatment,30,0.15,50111,0.8513,Equipment lease,0,16848,-1600,0,False
+2019,water treatment,30,0.15,50111,0.8513,On-site PPA,0,9638,5611,0,True
+2019,water treatment,30,0.15,50111,0.8513,Community solar,4486,0,-524,5404,False
+2019,administration,10,0,16704,0.8103,Equipment lease,0,4972,967,0,True
+2019,administration,10,0,16704,0.8103,On-site PPA,0,2996,2943,0,True
+2019,administration,10,0,16704,0.8103,Community solar,1495,0,1325,1801,True
+2019,administration,10,0.15,16704,0.8103,Equipment lease,0,4972,-533,0,False
+2019,administration,10,0.15,16704,0.8103,On-site PPA,0,2996,1443,0,True
+2019,administration,10,0.15,16704,0.8103,Community solar,1495,0,-175,1801,False
+2019,administration,20,0,33407,0.5884,Equipment lease,0,3342,1933,0,True
+2019,administration,20,0,33407,0.5884,On-site PPA,0,4008,1268,0,True
+2019,administration,20,0,33407,0.5884,Community solar,2991,0,2651,3603,True
+2019,administration,20,0.15,33407,0.5884,Equipment lease,0,3342,-1067,0,False
+2019,administration,20,0.15,33407,0.5884,On-site PPA,0,4008,-1732,0,False
+2019,administration,20,0.15,33407,0.5884,Community solar,2991,0,-349,3603,False
+2019,administration,30,0,50111,0.4383,Equipment lease,0,-1410,2900,0,False
+2019,administration,30,0,50111,0.4383,On-site PPA,0,4276,-2786,0,False
+2019,administration,30,0,50111,0.4383,Community solar,4486,0,3976,5404,True
+2019,administration,30,0.15,50111,0.4383,Equipment lease,0,-1410,-1600,0,False
+2019,administration,30,0.15,50111,0.4383,On-site PPA,0,4276,-7286,0,False
+2019,administration,30,0.15,50111,0.4383,Community solar,4486,0,-524,5404,False
+2019,warehouse refrigeration,10,0,16704,0.728,Equipment lease,0,4181,967,0,True
+2019,warehouse refrigeration,10,0,16704,0.728,On-site PPA,0,3061,2086,0,True
+2019,warehouse refrigeration,10,0,16704,0.728,Community solar,1495,0,1325,1801,True
+2019,warehouse refrigeration,10,0.15,16704,0.728,Equipment lease,0,4181,-533,0,False
+2019,warehouse refrigeration,10,0.15,16704,0.728,On-site PPA,0,3061,586,0,True
+2019,warehouse refrigeration,10,0.15,16704,0.728,Community solar,1495,0,-175,1801,False
+2019,warehouse refrigeration,20,0,33407,0.5473,Equipment lease,0,3287,1933,0,True
+2019,warehouse refrigeration,20,0,33407,0.5473,On-site PPA,0,4808,412,0,True
+2019,warehouse refrigeration,20,0,33407,0.5473,Community solar,2991,0,2651,3603,True
+2019,warehouse refrigeration,20,0.15,33407,0.5473,Equipment lease,0,3287,-1067,0,False
+2019,warehouse refrigeration,20,0.15,33407,0.5473,On-site PPA,0,4808,-2588,0,False
+2019,warehouse refrigeration,20,0.15,33407,0.5473,Community solar,2991,0,-349,3603,False
+2019,warehouse refrigeration,30,0,50111,0.4441,Equipment lease,0,508,2900,0,True
+2019,warehouse refrigeration,30,0,50111,0.4441,On-site PPA,0,6015,-2606,0,False
+2019,warehouse refrigeration,30,0,50111,0.4441,Community solar,4486,0,3976,5404,True
+2019,warehouse refrigeration,30,0.15,50111,0.4441,Equipment lease,0,508,-1600,0,False
+2019,warehouse refrigeration,30,0.15,50111,0.4441,On-site PPA,0,6015,-7106,0,False
+2019,warehouse refrigeration,30,0.15,50111,0.4441,Community solar,4486,0,-524,5404,False
+2020,water treatment,10,0,16431,0.9721,Equipment lease,0,7073,967,0,True
+2020,water treatment,10,0,16431,0.9721,On-site PPA,0,3675,4364,0,True
+2020,water treatment,10,0,16431,0.9721,Community solar,1495,0,1051,1772,True
+2020,water treatment,10,0.15,16431,0.9721,Equipment lease,0,7073,-533,0,False
+2020,water treatment,10,0.15,16431,0.9721,On-site PPA,0,3675,2864,0,True
+2020,water treatment,10,0.15,16431,0.9721,Community solar,1495,0,-449,1772,False
+2020,water treatment,20,0,32863,0.9567,Equipment lease,0,13715,1933,0,True
+2020,water treatment,20,0,32863,0.9567,On-site PPA,0,7235,8414,0,True
+2020,water treatment,20,0,32863,0.9567,Community solar,2991,0,2103,3544,True
+2020,water treatment,20,0.15,32863,0.9567,Equipment lease,0,13715,-1067,0,False
+2020,water treatment,20,0.15,32863,0.9567,On-site PPA,0,7235,5414,0,True
+2020,water treatment,20,0.15,32863,0.9567,Community solar,2991,0,-897,3544,False
+2020,water treatment,30,0,49294,0.8574,Equipment lease,0,16245,2900,0,True
+2020,water treatment,30,0,49294,0.8574,On-site PPA,0,9576,9569,0,True
+2020,water treatment,30,0,49294,0.8574,Community solar,4486,0,3154,5316,True
+2020,water treatment,30,0.15,49294,0.8574,Equipment lease,0,16245,-1600,0,False
+2020,water treatment,30,0.15,49294,0.8574,On-site PPA,0,9576,5069,0,True
+2020,water treatment,30,0.15,49294,0.8574,Community solar,4486,0,-1346,5316,False
+2020,administration,10,0,16431,0.811,Equipment lease,0,4707,967,0,True
+2020,administration,10,0,16431,0.811,On-site PPA,0,2959,2715,0,True
+2020,administration,10,0,16431,0.811,Community solar,1495,0,1051,1772,True
+2020,administration,10,0.15,16431,0.811,Equipment lease,0,4707,-533,0,False
+2020,administration,10,0.15,16431,0.811,On-site PPA,0,2959,1215,0,True
+2020,administration,10,0.15,16431,0.811,Community solar,1495,0,-449,1772,False
+2020,administration,20,0,32863,0.5941,Equipment lease,0,3061,1933,0,True
+2020,administration,20,0,32863,0.5941,On-site PPA,0,4008,987,0,True
+2020,administration,20,0,32863,0.5941,Community solar,2991,0,2103,3544,True
+2020,administration,20,0.15,32863,0.5941,Equipment lease,0,3061,-1067,0,False
+2020,administration,20,0.15,32863,0.5941,On-site PPA,0,4008,-2013,0,False
+2020,administration,20,0.15,32863,0.5941,Community solar,2991,0,-897,3544,False
+2020,administration,30,0,49294,0.4451,Equipment lease,0,-1706,2900,0,False
+2020,administration,30,0,49294,0.4451,On-site PPA,0,4288,-3093,0,False
+2020,administration,30,0,49294,0.4451,Community solar,4486,0,3154,5316,True
+2020,administration,30,0.15,49294,0.4451,Equipment lease,0,-1706,-1600,0,False
+2020,administration,30,0.15,49294,0.4451,On-site PPA,0,4288,-7593,0,False
+2020,administration,30,0.15,49294,0.4451,Community solar,4486,0,-1346,5316,False
+2020,warehouse refrigeration,10,0,16431,0.7328,Equipment lease,0,3976,967,0,True
+2020,warehouse refrigeration,10,0,16431,0.7328,On-site PPA,0,3028,1914,0,True
+2020,warehouse refrigeration,10,0,16431,0.7328,Community solar,1495,0,1051,1772,True
+2020,warehouse refrigeration,10,0.15,16431,0.7328,Equipment lease,0,3976,-533,0,False
+2020,warehouse refrigeration,10,0.15,16431,0.7328,On-site PPA,0,3028,414,0,True
+2020,warehouse refrigeration,10,0.15,16431,0.7328,Community solar,1495,0,-449,1772,False
+2020,warehouse refrigeration,20,0,32863,0.5527,Equipment lease,0,2979,1933,0,True
+2020,warehouse refrigeration,20,0,32863,0.5527,On-site PPA,0,4773,140,0,True
+2020,warehouse refrigeration,20,0,32863,0.5527,Community solar,2991,0,2103,3544,True
+2020,warehouse refrigeration,20,0.15,32863,0.5527,Equipment lease,0,2979,-1067,0,False
+2020,warehouse refrigeration,20,0.15,32863,0.5527,On-site PPA,0,4773,-2860,0,False
+2020,warehouse refrigeration,20,0.15,32863,0.5527,Community solar,2991,0,-897,3544,False
+2020,warehouse refrigeration,30,0,49294,0.4498,Equipment lease,0,140,2900,0,True
+2020,warehouse refrigeration,30,0,49294,0.4498,On-site PPA,0,5991,-2951,0,False
+2020,warehouse refrigeration,30,0,49294,0.4498,Community solar,4486,0,3154,5316,True
+2020,warehouse refrigeration,30,0.15,49294,0.4498,Equipment lease,0,140,-1600,0,False
+2020,warehouse refrigeration,30,0.15,49294,0.4498,On-site PPA,0,5991,-7451,0,False
+2020,warehouse refrigeration,30,0.15,49294,0.4498,Community solar,4486,0,-1346,5316,False
+2021,water treatment,10,0,16362,0.9709,Equipment lease,0,6984,967,0,True
+2021,water treatment,10,0,16362,0.9709,On-site PPA,0,3666,4285,0,True
+2021,water treatment,10,0,16362,0.9709,Community solar,1495,0,982,1765,True
+2021,water treatment,10,0.15,16362,0.9709,Equipment lease,0,6984,-533,0,False
+2021,water treatment,10,0.15,16362,0.9709,On-site PPA,0,3666,2785,0,True
+2021,water treatment,10,0.15,16362,0.9709,Community solar,1495,0,-518,1765,False
+2021,water treatment,20,0,32724,0.9539,Equipment lease,0,13495,1933,0,True
+2021,water treatment,20,0,32724,0.9539,On-site PPA,0,7205,8224,0,True
+2021,water treatment,20,0,32724,0.9539,Community solar,2991,0,1963,3529,True
+2021,water treatment,20,0.15,32724,0.9539,Equipment lease,0,13495,-1067,0,False
+2021,water treatment,20,0.15,32724,0.9539,On-site PPA,0,7205,5224,0,True
+2021,water treatment,20,0.15,32724,0.9539,Community solar,2991,0,-1037,3529,False
+2021,water treatment,30,0,49086,0.8563,Equipment lease,0,16005,2900,0,True
+2021,water treatment,30,0,49086,0.8563,On-site PPA,0,9554,9352,0,True
+2021,water treatment,30,0,49086,0.8563,Community solar,4486,0,2945,5294,True
+2021,water treatment,30,0.15,49086,0.8563,Equipment lease,0,16005,-1600,0,False
+2021,water treatment,30,0.15,49086,0.8563,On-site PPA,0,9554,4852,0,True
+2021,water treatment,30,0.15,49086,0.8563,Community solar,4486,0,-1555,5294,False
+2021,administration,10,0,16362,0.8154,Equipment lease,0,4707,967,0,True
+2021,administration,10,0,16362,0.8154,On-site PPA,0,2974,2700,0,True
+2021,administration,10,0,16362,0.8154,Community solar,1495,0,982,1765,True
+2021,administration,10,0.15,16362,0.8154,Equipment lease,0,4707,-533,0,False
+2021,administration,10,0.15,16362,0.8154,On-site PPA,0,2974,1200,0,True
+2021,administration,10,0.15,16362,0.8154,Community solar,1495,0,-518,1765,False
+2021,administration,20,0,32724,0.597,Equipment lease,0,3031,1933,0,True
+2021,administration,20,0,32724,0.597,On-site PPA,0,4019,946,0,True
+2021,administration,20,0,32724,0.597,Community solar,2991,0,1963,3529,True
+2021,administration,20,0.15,32724,0.597,Equipment lease,0,3031,-1067,0,False
+2021,administration,20,0.15,32724,0.597,On-site PPA,0,4019,-2054,0,False
+2021,administration,20,0.15,32724,0.597,Community solar,2991,0,-1037,3529,False
+2021,administration,30,0,49086,0.4458,Equipment lease,0,-1809,2900,0,False
+2021,administration,30,0,49086,0.4458,On-site PPA,0,4298,-3207,0,False
+2021,administration,30,0,49086,0.4458,Community solar,4486,0,2945,5294,True
+2021,administration,30,0.15,49086,0.4458,Equipment lease,0,-1809,-1600,0,False
+2021,administration,30,0.15,49086,0.4458,On-site PPA,0,4298,-7707,0,False
+2021,administration,30,0.15,49086,0.4458,Community solar,4486,0,-1555,5294,False
+2021,warehouse refrigeration,10,0,16362,0.7428,Equipment lease,0,4068,967,0,True
+2021,warehouse refrigeration,10,0,16362,0.7428,On-site PPA,0,3075,1960,0,True
+2021,warehouse refrigeration,10,0,16362,0.7428,Community solar,1495,0,982,1765,True
+2021,warehouse refrigeration,10,0.15,16362,0.7428,Equipment lease,0,4068,-533,0,False
+2021,warehouse refrigeration,10,0.15,16362,0.7428,On-site PPA,0,3075,460,0,True
+2021,warehouse refrigeration,10,0.15,16362,0.7428,Community solar,1495,0,-518,1765,False
+2021,warehouse refrigeration,20,0,32724,0.5599,Equipment lease,0,3102,1933,0,True
+2021,warehouse refrigeration,20,0,32724,0.5599,On-site PPA,0,4845,191,0,True
+2021,warehouse refrigeration,20,0,32724,0.5599,Community solar,2991,0,1963,3529,True
+2021,warehouse refrigeration,20,0.15,32724,0.5599,Equipment lease,0,3102,-1067,0,False
+2021,warehouse refrigeration,20,0.15,32724,0.5599,On-site PPA,0,4845,-2809,0,False
+2021,warehouse refrigeration,20,0.15,32724,0.5599,Community solar,2991,0,-1037,3529,False
+2021,warehouse refrigeration,30,0,49086,0.4548,Equipment lease,0,228,2900,0,True
+2021,warehouse refrigeration,30,0,49086,0.4548,On-site PPA,0,6058,-2930,0,False
+2021,warehouse refrigeration,30,0,49086,0.4548,Community solar,4486,0,2945,5294,True
+2021,warehouse refrigeration,30,0.15,49086,0.4548,Equipment lease,0,228,-1600,0,False
+2021,warehouse refrigeration,30,0.15,49086,0.4548,On-site PPA,0,6058,-7430,0,False
+2021,warehouse refrigeration,30,0.15,49086,0.4548,Community solar,4486,0,-1555,5294,False

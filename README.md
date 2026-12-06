@@ -43,3 +43,5 @@ See the [shared-savings study](SHARED_SAVINGS.md), [editable monthly assumptions
 The calculator now compares a fixed equipment lease, on-site PPA and community solar. Review the [commercial assumptions and experiment](COMMERCIAL.md#run-the-commercial-calculator-experiment) and [participant results](results/commercial-agreements.csv).
 
 [Historical meter and tariff replay in Granada](studies/granada/README.md) compares three agreements and three array sizes for warehouse refrigeration, administration and water treatment using published load profiles and bill-derived tariff periods.
+
+[Hourly weather feasibility replay](studies/granada/weather.md) stress-tests the agreement rankings using three PVGIS weather years and a higher installation cost. [All 162 results](results/weather-feasibility.csv).
