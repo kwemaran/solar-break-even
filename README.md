@@ -47,3 +47,5 @@ The calculator now compares a fixed equipment lease, on-site PPA and community s
 [Hourly weather feasibility replay](studies/granada/weather.md) stress-tests the agreement rankings using three PVGIS weather years and a higher installation cost. [All 162 results](results/weather-feasibility.csv).
 
 [Pololu first-year holdout](studies/pololu/README.md) checks a commercial owner's pre-installation assumptions against a year of reported generation and utility bills, and explains why those records alone cannot select a financing contract.
+
+[Investor evidence and first paid pilot](pilot/README.md) includes a runnable school PPA billing example, competitor comparison, pricing experiment and validation gates.
