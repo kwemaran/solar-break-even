@@ -1,0 +1,31 @@
+synthetic_month,agreement,host_operating_savings_usd,partner_cash_after_om_before_capital_usd,host_upfront_usd
+normal,no solar,0,,0
+normal,purchase,3551.0,,650000
+normal,fixed lease,1092.67,2458.33,0
+normal,all-output PPA,1019.33,2531.67,0
+normal,realized savings share,1227.8,2323.2,0
+normal,community solar (eligibility and quote missing),,,
+cloud,no solar,0,,0
+cloud,purchase,890.77,,650000
+cloud,fixed lease,-1567.57,2458.33,0
+cloud,all-output PPA,356.77,534.0,0
+cloud,realized savings share,429.73,461.04,0
+cloud,community solar (eligibility and quote missing),,,
+closure_credit_banked,no solar,0,,0
+closure_credit_banked,purchase,318.57,,650000
+closure_credit_banked,fixed lease,-2139.77,2458.33,0
+closure_credit_banked,all-output PPA,-2213.1,2531.67,0
+closure_credit_banked,realized savings share,258.07,60.5,0
+closure_credit_banked,community solar (eligibility and quote missing),,,
+bank_released,no solar,0,,0
+bank_released,purchase,5351.0,,650000
+bank_released,fixed lease,2892.67,2458.33,0
+bank_released,all-output PPA,2819.33,2531.67,0
+bank_released,realized savings share,1767.8,3583.2,0
+bank_released,community solar (eligibility and quote missing),,,
+peak_persists,no solar,0,,0
+peak_persists,purchase,2671.0,,650000
+peak_persists,fixed lease,212.67,2458.33,0
+peak_persists,all-output PPA,139.33,2531.67,0
+peak_persists,realized savings share,963.8,1707.2,0
+peak_persists,community solar (eligibility and quote missing),,,
