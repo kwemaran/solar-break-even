@@ -40,3 +40,24 @@ else:
 st.table([{"Solar used on site": f"{pct}%", f"Net present value ({currency})": round(scenario(pct)[0])}
           for pct in sorted({0, 25, 50, share, 75, 100})])
 st.caption("Owner-funded, grid-connected installation. Flat energy rates in today's money. Financing, taxes, demand charges, batteries and replacement costs require separate analysis.")
+
+from commercial_models import compare
+
+st.header("Compare third-party agreements")
+st.write("Use the same installation, rates and horizon above. All prices are constant in today's money. The developer pays installation and upkeep and receives the grant.")
+left, right = st.columns(2)
+lease = left.number_input("Annual equipment lease payment from occupant", 0, value=6500)
+ppa = left.number_input("PPA price per on-site kWh", 0.0, value=.12, format="%.3f")
+rent = left.number_input("Annual community solar roof rent to owner", 0, value=1500)
+enrolled = right.slider("Community generation allocated to subscribers (%)", 0, 100, 90)
+credit = right.number_input("Utility bill credit per allocated kWh", 0.0, value=.16, format="%.3f")
+price = right.number_input("Subscriber payment per allocated kWh", 0.0, value=.13, format="%.3f")
+admin = right.number_input("Annual community program administration", 0, value=500)
+connection = right.number_input("Additional community interconnection cost", 0, value=5000)
+rows = compare(generation, share / 100, retail, export, quote, grant, upkeep, years,
+               discount / 100, decay / 100, lease, ppa, rent, enrolled / 100,
+               credit, price, admin, connection)
+st.write(f"Lifetime net present value by participant ({currency}). A negative developer value means receipts fall short of the entered return.")
+roles = ["Roof owner", "Occupant", "Developer", "Subscribers"]
+st.table([{"Agreement": name, **dict(zip(roles, map(round, values)))} for name, values in rows.items()])
+st.caption("For an owner-occupier add the first two columns. The equipment lessee keeps export receipts. The PPA developer sells surplus. Community solar allocates generation off site, with unallocated energy earning the export rate. Confirm local eligibility and credit rules.")

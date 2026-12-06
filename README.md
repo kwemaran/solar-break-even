@@ -39,3 +39,5 @@ See the [shared-savings study](SHARED_SAVINGS.md), [editable monthly assumptions
 [International school and nonprofit cases](INTERNATIONAL.md) compare how PPAs, community loans and resilience projects performed and distinguish forecasts from completed repayments.
 
 [Commercial rooftop case studies](COMMERCIAL.md) cover warehouses, factories, a shopping mall and a logistics hub across six countries, including how tenant meters and community subscribers change who benefits.
+
+The calculator now compares a fixed equipment lease, on-site PPA and community solar. Review the [commercial assumptions and experiment](COMMERCIAL.md#run-the-commercial-calculator-experiment) and [participant results](results/commercial-agreements.csv).

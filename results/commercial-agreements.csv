@@ -1,0 +1,16 @@
+building,onsite_fraction,subscribed_fraction,agreement,roof_owner_npv,occupant_npv,developer_npv,subscribers_npv
+Dry warehouse,0.2,0.9,Equipment lease,0,-488900,84666,0
+Dry warehouse,0.2,0.9,On-site PPA,0,67104,-471339,0
+Dry warehouse,0.2,0.9,Community solar,99698,0,54802,150985
+Refrigerated warehouse,0.9,0.9,Equipment lease,0,333130,84666,0
+Refrigerated warehouse,0.9,0.9,On-site PPA,0,301970,115826,0
+Refrigerated warehouse,0.9,0.9,Community solar,99698,0,54802,150985
+Shopping centre,0.65,0.9,Equipment lease,0,39548,84666,0
+Shopping centre,0.65,0.9,On-site PPA,0,218090,-93876,0
+Shopping centre,0.65,0.9,Community solar,99698,0,54802,150985
+Factory,0.8,0.9,Equipment lease,0,215697,84666,0
+Factory,0.8,0.9,On-site PPA,0,268418,31945,0
+Factory,0.8,0.9,Community solar,99698,0,54802,150985
+"Dry warehouse, weak enrollment",0.2,0.4,Equipment lease,0,-488900,84666,0
+"Dry warehouse, weak enrollment",0.2,0.4,On-site PPA,0,67104,-471339,0
+"Dry warehouse, weak enrollment",0.2,0.4,Community solar,99698,0,-448482,67104
