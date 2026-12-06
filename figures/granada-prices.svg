@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 217" role="img" aria-labelledby="title" font-family="sans-serif">
+<title id="title">Modeled • Most the company can pay upfront</title>
+<rect x="0" y="0" width="720" height="217" fill="white"/>
+<text x="18" y="32" text-anchor="start" font-size="22" fill="#173246">Modeled • Most the company can pay upfront</text>
+<text x="545.0" y="64" text-anchor="middle" font-size="17" fill="#173246">€20,000 price</text>
+<text x="14" y="101" text-anchor="start" font-size="16" fill="#173246">Water treatment</text>
+<rect x="205" y="84" width="363.84352000000007" height="22" fill="#176994"/>
+<text x="575.8435200000001" y="101" text-anchor="start" font-size="16" fill="#173246">€21,403</text>
+<text x="14" y="143" text-anchor="start" font-size="16" fill="#173246">Administration</text>
+<rect x="205" y="126" width="280.8621" height="22" fill="#176994"/>
+<text x="492.8621" y="143" text-anchor="start" font-size="16" fill="#173246">€16,521</text>
+<text x="14" y="185" text-anchor="start" font-size="16" fill="#173246">Warehouse refrigeration</text>
+<rect x="205" y="168" width="241.63766" height="22" fill="#176994"/>
+<text x="453.63766" y="185" text-anchor="start" font-size="16" fill="#173246">€14,214</text>
+<path d="M545.0 71 v135" stroke="#202020" stroke-width="2" stroke-dasharray="4 3"/>
+</svg>

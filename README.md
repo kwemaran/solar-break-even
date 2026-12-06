@@ -1,51 +1,73 @@
 # Solar Break-Even
 
-When does a rooftop solar quote make economic sense for a school, care home, charity, business or public building? Start with an owner-funded purchase. Enter the quote, local utility rates and estimated generation. The calculator reports the largest upfront price justified by future savings, the lifetime surplus or shortfall in today's money, and the first year discounted savings cover the purchase.
+Imagine your school would spend **$100 on electricity this month**. A company buys solar panels for the roof. The school uses the sunshine to make some of its own electricity, so the power company charges it **$70**. What happens to the **$30** the school saved?
 
-## Try the prototype
+In this **synthetic** (made-up) deal, the school pays the solar company 70 cents of every dollar saved. The company gets **$21**. The school spends **$91** altogether and keeps **$9** for things like books.
 
-From the repository directory:
+![The company pays for the panels. A $30 drop in the school’s utility bill leaves $21 for the company and $9 for the school.](figures/money-flow.svg)
 
-    python -m venv .venv
-    source .venv/bin/activate
-    python -m pip install -r requirements.txt
-    streamlit run app.py
+**Now imagine a cloudy month.** The same $100 bill only drops to $90. The company gets $7 and the school keeps $3. If the panels save nothing, the company gets nothing that month.
 
-Run the model tests with python -m unittest. The calculator starts with hypothetical values. Selecting a currency changes the label only. Replace all monetary inputs together.
+The school can come out ahead while the solar company loses money. The company paid for all the panels at the start and still has to take care of them. Years of small payments might never cover that cost. **Solar Break-Even asks whether the deal works for both sides.** In a real building, the tricky part is figuring out what its bill would have been that same month without the panels.
 
-## How the estimate works
+## What we found
 
-For each solar kWh used immediately, the building avoids the variable import charge. Exported kWh earn the export rate. Each year, reduce generation by the assumed degradation, subtract upkeep and discount the net cash flow to today. Add the grant and subtract the installed quote to obtain net present value. A positive result means the purchase clears the chosen real discount rate under those assumptions.
+### When does the building use electricity?
 
-Estimate self-use by matching consumption and expected solar generation in each interval across a year. Sum the smaller of load and generation in each interval and divide by total generation. A school's holidays can matter even if its annual electricity use exceeds solar production. With bills alone, use the sensitivity table to see whether the decision changes across plausible shares.
+**Modeled · Granada, Spain.** A building can use solar power as it’s made or send it to the grid. In this study, using it on site was worth more. We tried the same panels on three electricity-use patterns taken from published summer and winter weeks. We used those weeks to estimate a year.
 
-## Research program
+![Maximum financeable prices: water treatment €21,403, administration €16,521, and warehouse refrigeration €14,214. Only water treatment exceeds the €20,000 price line.](figures/granada-prices.svg)
 
-1. Pilot at a willing school or residential nonprofit. Collect a dated installer quote, tariff, expected AC production, a full year of load and any confirmed grant. Keep identifiable bills and meter files in private-data/.
-2. Compare candidate array sizes against interval load, including closures. Report the best-size range under low and high yield, export compensation and replacement costs.
-3. Reconstruct the site's pre-solar bills. Validate those bills and compare the forecast against an independent model such as [SAM](https://sam.nrel.gov/) before adding demand charges, time-of-use pricing or financing.
-4. With permission, compare the forecast to post-installation production and bills. Publish anonymized assumptions, errors and cases where the recommendation changes. Evaluate backup power and social benefits separately.
+| Building use | Most the company could pay upfront | At a €20,000 price |
+|---|---:|---|
+| Water treatment | €21,403 | Works under these assumptions |
+| Administration | €16,521 | Needs €3,479 upfront support |
+| Warehouse refrigeration | €14,214 | Needs €5,786 upfront support |
 
-The current prototype assumes constant real tariffs and upkeep, constant self-use share and zero terminal value. The horizon should reflect who owns the roof and receives the savings. The public website is a future release.
+The company keeps 70% of the modeled savings, pays for upkeep, and seeks a 5% annual return after inflation over 20 years. Even at the water-treatment site, buying outright gives the building about **€1,403 more lifetime value in today’s money**, if it can spare €20,000 today and values future money at the same rate. [Load profiles and tariff](studies/granada/README.md) · [Financing results](results/granada-ceilings.csv)
 
-## How much electricity must the building use on site?
+### Who gets the money from clean-energy certificates?
 
-The default hypothetical quote breaks even at approximately 54.42% self-use. With flat rates, shifting one kWh from export to local use always changes savings by the same amount. The calculator evaluates the two endpoints and interpolates the crossing. If exports earn more than imports cost, the crossing is an upper limit. Equal tariffs make the result independent of self-use.
+**Reported · Midd-West School District, Pennsylvania.** The district paid for solar electricity under a power purchase agreement (PPA). It also owned certificates representing the clean electricity produced and sold them for **$106,646**. The published 2021–22 figures cover two installations together.
 
-## Partner-financed installations
+![Compared with projected grid-only spending, utility and solar payments alone cost $26,098 more. Including certificate sales makes the district $80,548 better off.](figures/midd-west.svg)
 
-See the [shared-savings study](SHARED_SAVINGS.md), [editable monthly assumptions](examples/shared-contract.json) and [scenario results](results/shared-contract.csv) for the partner return, school savings and grant needed to make a deal work.
+The district projected it would spend **$630,000** buying only grid power. Its utility and PPA payments came to **$656,098**, or **$26,098 more**. After certificate sales, its net cost was **$549,452**, or **$80,548 less**. For a school comparing offers, one question can change the answer: *Who gets to sell those certificates?* The underlying individual invoices and signed contract still need independent verification. [Case and source](SPRINT.md) · [Budget calculation](midd_west.py)
 
-[International school and nonprofit cases](INTERNATIONAL.md) compare how PPAs, community loans and resilience projects performed and distinguish forecasts from completed repayments.
+### When should the calculator say “too close to call”?
 
-[Commercial rooftop case studies](COMMERCIAL.md) cover warehouses, factories, a shopping mall and a logistics hub across six countries, including how tenant meters and community subscribers change who benefits.
+**Synthetic · Pilot test.** We rebuilt a year of made-up bills. Adding up the size of each monthly mistake gave **0.75%** of the year’s billed spending. Yet the lease beat savings sharing by just **$11.58** for the year. If the difference between the offers could shift by **$100**, either could win. The calculator leaves the choice open. [Worked example and decision rules](pilot/intake/README.md)
 
-The calculator now compares a fixed equipment lease, on-site PPA and community solar. Review the [commercial assumptions and experiment](COMMERCIAL.md#run-the-commercial-calculator-experiment) and [participant results](results/commercial-agreements.csv).
+## What can a building compare?
 
-[Historical meter and tariff replay in Granada](studies/granada/README.md) compares three agreements and three array sizes for warehouse refrigeration, administration and water treatment using published load profiles and bill-derived tariff periods.
+| Option | Who pays for what? |
+|---|---|
+| No solar | The building keeps buying electricity from its utility. |
+| Buy the panels | The building pays upfront, covers upkeep, and keeps the savings. |
+| Lease | The building pays a fixed fee to use the panels. |
+| On-site PPA | The building pays an agreed price for each unit of solar electricity covered by the contract. |
+| Share the savings | A partner buys the panels. Its payment depends on the bill savings the agreement counts. |
+| Community solar | Where eligible, the building subscribes to a shared project and weighs the bill credits against the subscription cost. |
 
-[Hourly weather feasibility replay](studies/granada/weather.md) stress-tests the agreement rankings using three PVGIS weather years and a higher installation cost. [All 162 results](results/weather-feasibility.csv).
+## Run it
 
-[Pololu first-year holdout](studies/pololu/README.md) checks a commercial owner's pre-installation assumptions against a year of reported generation and utility bills, and explains why those records alone cannot select a financing contract.
+From this branch’s repository folder, run these commands to open the calculator:
 
-[Investor evidence and first paid pilot](pilot/README.md) includes a runnable school PPA billing example, competitor comparison, pricing experiment and validation gates.
+```bash
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
+
+The app explores purchases and third-party offers. For the research results and graphics, run:
+
+```bash
+python granada_ceiling.py
+python midd_west.py
+python pilot_gate.py
+python readme_figures.py
+python -m unittest discover
+```
+
+[Monthly savings-share model](SHARED_SAVINGS.md) · [Commercial agreements](COMMERCIAL.md) · [International cases](INTERNATIONAL.md) · [First-year factory study](studies/pololu/README.md)
+
+**Next step:** Run one private review with a willing building. Collect two years of redacted bills and meter readings, its tariff, its signed agreement, and a second dated offer. Set the rules using the first year, then open the second year and check whether the predicted winner survives the billing errors. [Pilot intake templates](pilot/intake/)

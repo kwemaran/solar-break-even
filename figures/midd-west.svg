@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-labelledby="title" font-family="sans-serif">
+<title id="title">Reported payments • Midd-West school district</title>
+<rect x="0" y="0" width="720" height="200" fill="white"/>
+<text x="18" y="32" text-anchor="start" font-size="22" fill="#173246">Reported payments • Midd-West school district</text>
+<text x="322" y="67" text-anchor="middle" font-size="16" fill="#173246">Projected grid-only cost</text>
+<rect x="321" y="73" width="2" height="108" fill="#173246"/>
+<text x="15" y="105" text-anchor="start" font-size="16" fill="#173246">Without certificates</text>
+<rect x="243.70600000000002" y="89" width="78.294" height="20" fill="#a44816"/>
+<text x="282.853" y="128" text-anchor="middle" font-size="16" fill="#173246">$26,098 costlier</text>
+<text x="15" y="159" text-anchor="start" font-size="16" fill="#173246">With certificates</text>
+<rect x="322" y="143" width="241.644" height="20" fill="#176994"/>
+<text x="442.822" y="182" text-anchor="middle" font-size="16" fill="#173246">$80,548 cheaper</text>
+</svg>
