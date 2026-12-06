@@ -45,3 +45,5 @@ The calculator now compares a fixed equipment lease, on-site PPA and community s
 [Historical meter and tariff replay in Granada](studies/granada/README.md) compares three agreements and three array sizes for warehouse refrigeration, administration and water treatment using published load profiles and bill-derived tariff periods.
 
 [Hourly weather feasibility replay](studies/granada/weather.md) stress-tests the agreement rankings using three PVGIS weather years and a higher installation cost. [All 162 results](results/weather-feasibility.csv).
+
+[Pololu first-year holdout](studies/pololu/README.md) checks a commercial owner's pre-installation assumptions against a year of reported generation and utility bills, and explains why those records alone cannot select a financing contract.

@@ -1,0 +1,14 @@
+metric,value,unit
+pre_install_generation_target,500000,kWh
+holdout_generation_reported,461000,kWh
+holdout_generation_with_owner_gap_estimate,486000,kWh
+corrected_minus_target,-14000,kWh
+signed_error_pct_of_target,-2.8,%
+forecast_gross_value,50000,USD
+reported_output_at_frozen_price,46100,USD
+gap_adjusted_output_at_frozen_price,48600,USD
+prior_12_months_utility_bill,66719,USD
+holdout_12_months_utility_bill,17607,USD
+observed_change_in_bill_before_minus_after,49112,USD
+reported_net_grid_usage,38206,kWh
+estimated_total_site_load,524206,kWh
