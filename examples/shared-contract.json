@@ -1,0 +1,8 @@
+{
+  "capital_cost": 1800000, "grant": 0, "years": 15, "real_return": 0.08,
+  "annual_upkeep": 25000, "replacement_year": 10, "replacement_cost": 180000,
+  "degradation": 0.005, "school_min_share": 0.30, "import_rate": 8,
+  "export_rate": 2, "monthly_extra_charge": 0,
+  "monthly_generation": [5000,5000,5000,5000,5000,2500,2500,5000,5000,2500,2500,5000],
+  "monthly_self_use": [0.8,0.8,0.8,0.2,0.2,0.96,0.96,0.8,0.8,0.96,0.96,0.8]
+}

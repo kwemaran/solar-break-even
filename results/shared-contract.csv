@@ -1,0 +1,5 @@
+scenario,required_partner_pct,allowed_partner_pct,partner_npv,extra_grant_needed,school_year_one,worst_school_month,passes
+base,77.75,70.0,-209811,209811,94080,4475,False
+lower generation,97.19,70.0,-588869,588869,75264,3580,False
+unpaid exports,85.68,70.0,-385182,385182,85440,2237,False
+combined,107.1,70.0,-729165,729165,68352,1790,False
