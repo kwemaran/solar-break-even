@@ -37,3 +37,5 @@ The default hypothetical quote breaks even at approximately 54.42% self-use. Wit
 See the [shared-savings study](SHARED_SAVINGS.md), [editable monthly assumptions](examples/shared-contract.json) and [scenario results](results/shared-contract.csv) for the partner return, school savings and grant needed to make a deal work.
 
 [International school and nonprofit cases](INTERNATIONAL.md) compare how PPAs, community loans and resilience projects performed and distinguish forecasts from completed repayments.
+
+[Commercial rooftop case studies](COMMERCIAL.md) cover warehouses, factories, a shopping mall and a logistics hub across six countries, including how tenant meters and community subscribers change who benefits.
